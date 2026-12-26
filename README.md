@@ -1,0 +1,1 @@
+# Buyurtmalar-jadvalini-2NF-va-3NF-ga-normallashtirish
